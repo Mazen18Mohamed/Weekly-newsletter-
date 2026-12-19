@@ -165,12 +165,19 @@ html[data-theme=dark] .strip.warn .strip-head .n { background: #D0A25E; }
 <style>.joinbtn{display:inline-block;margin-inline-start:8px;padding:2px 12px;border:1px solid currentColor;border-radius:6px;font-size:13px;font-weight:700;text-decoration:none;color:#24463A;background:#E4ECE1}html[data-theme=dark] .joinbtn{color:#D8C49A;background:#2A2C22}</style>
 <style>
 .finals-wrap{overflow-x:auto}
-table.finals{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
-table.finals th,table.finals td{padding:8px 10px;text-align:right;vertical-align:top;border-bottom:1px solid rgba(128,128,128,.35)}
-table.finals th{font-weight:700;font-size:13px;opacity:.75;white-space:nowrap}
-table.finals td.subj{font-weight:700;font-size:15px}
+table.finals{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.55}
+table.finals th,table.finals td{padding:8px 9px;text-align:right;vertical-align:top;border-bottom:1px solid rgba(128,128,128,.35)}
+table.finals th{font-weight:700;font-size:12.5px;opacity:.75;white-space:nowrap}
+table.finals td.subj{font-weight:700;font-size:14.5px}
 table.finals .t{display:block}
 table.finals td[data-label="الوقت"] .t{white-space:nowrap}
+table.finals td.fmtcell{font-size:13px;line-height:1.65;min-width:186px}
+table.finals td[data-label="التاريخ"]{min-width:96px}
+table.finals td[data-label="المكان"]{min-width:118px}
+table.finals td[data-label="المكان"] bdi{white-space:nowrap}
+table.finals td.fmtcell .v{display:block}
+table.finals td.fmtcell .dot{opacity:.4;padding:0 3px}
+table.finals td.fmtcell .fp{display:inline-block;max-width:100%}
 .finalnote{font-size:12.5px;opacity:.7;margin:10px 2px 0}
 @media (max-width:560px){
  table.finals thead{display:none}
@@ -181,6 +188,9 @@ table.finals td[data-label="الوقت"] .t{white-space:nowrap}
  table.finals td .v{flex:1 1 auto;min-width:0}
  table.finals td.subj{padding:0 0 6px}
  table.finals td.subj::before{display:none}
+ table.finals td.fmtcell{display:block;margin-top:5px;padding-top:6px;border-top:1px dashed rgba(128,128,128,.3)}
+ table.finals td.fmtcell::before{display:block;flex:none;padding:0 0 2px}
+ table.finals td.fmtcell .v{display:block;width:100%;white-space:normal;overflow-wrap:break-word}
 }
 </style>
 </head>
@@ -190,7 +200,7 @@ table.finals td[data-label="الوقت"] .t{white-space:nowrap}
     <button class="menu-btn" id="menuBtn" onclick="openMenu()" aria-label="القائمة"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <div class="kicker">النشرة الأسبوعية</div>
     <h1>الأسبوع الرابع عشر</h1>
-    <div class="meta">آخر تحديث: السبت 19/12/2026 - 9:06 صباحاً</div>
+    <div class="meta">آخر تحديث: السبت 19/12/2026 - 2:18 مساءً</div>
     
   </header>
 
@@ -209,18 +219,18 @@ table.finals td[data-label="الوقت"] .t{white-space:nowrap}
       <div class="sec-head"><span class="sec-num">1</span><h2>جدول الفاينل</h2><span class="count">10 امتحانات</span></div>
       <div class="finals-wrap">
     <table class="finals">
-      <thead><tr><th>المادة</th><th>التاريخ</th><th>النوع</th><th>الوقت</th><th>المكان</th></tr></thead>
+      <thead><tr><th>المادة</th><th>التاريخ</th><th>النوع</th><th>الوقت</th><th>المكان</th><th>نظام الامتحان</th></tr></thead>
       <tbody>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Anatomy1</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>26/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Practical, Oral, Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">Oral 11:30–11:45</bdi></span><span class="t">نظري <bdi dir="ltr">11:45–1:45</bdi></span><span class="t">عملي من <bdi>2</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span><span class="t">مبنى المعامل (<bdi dir="ltr">Labs Building</bdi>)</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biology</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>28/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">11:30–12:30</bdi></span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Communication Skills</span></td><td data-label="التاريخ"><span class="v">الأربع <bdi>30/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">10:30–11:30</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Pathology</span></td><td data-label="التاريخ"><span class="v">الأحد <bdi>3/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">11:30–1:30</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>50</bdi> طالب في معامل الطب</span><span class="t"><bdi>150</bdi> في معامل السنتر</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biophysics</span></td><td data-label="التاريخ"><span class="v">الثلاثاء <bdi>5/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">1:30–3:30</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Physiology I</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>9/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Practical, Oral, Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">Oral 11:30–11:45</bdi></span><span class="t">نظري <bdi dir="ltr">11:45–1:45</bdi></span><span class="t">عملي من <bdi>2</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">مبنى المعامل</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Introduction of Computer</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>11/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">2–3</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>100</bdi> طالب معامل الطب</span><span class="t"><bdi>100</bdi> معامل السنتر</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Technical English Language</span></td><td data-label="التاريخ"><span class="v">الأربع <bdi>13/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">1–3</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t">معامل الطب</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biochemistry I</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>16/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">9–10</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t">معامل الطب</span></span></td></tr>
-      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Histology I</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>18/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">9–10</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>100</bdi> معامل الطب</span><span class="t"><bdi>100</bdi> معامل السنتر</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Anatomy1</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>26/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Practical, Oral, Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">Oral 11:30–11:45</bdi></span><span class="t">نظري <bdi dir="ltr">11:45–1:45</bdi></span><span class="t">عملي من <bdi>2</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span><span class="t">مبنى المعامل (<bdi dir="ltr">Labs Building</bdi>)</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">Final 40 درجة (MCQ &amp; Essay)</span><span class="dot">·</span><span class="fp">Oral 10 (True &amp; False)</span><span class="dot">·</span><span class="fp">Practical 10 (Data Show)</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biology</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>28/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">11:30–12:30</bdi></span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">40 درجة MCQ + 20 درجة Essay</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Communication Skills</span></td><td data-label="التاريخ"><span class="v">الأربع <bdi>30/12/2026</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">10:30–11:30</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">لسه منعرفش</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Pathology</span></td><td data-label="التاريخ"><span class="v">الأحد <bdi>3/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">11:30–1:30</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>50</bdi> طالب في معامل الطب</span><span class="t"><bdi>150</bdi> في معامل السنتر</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">MCQ</span><span class="dot">·</span><span class="fp">Matching</span><span class="dot">·</span><span class="fp">Complete</span><span class="dot">·</span><span class="fp">Scientific Term</span><span class="dot">·</span><span class="fp">(عدد الأسئلة لسه مش محدد)</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biophysics</span></td><td data-label="التاريخ"><span class="v">الثلاثاء <bdi>5/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">1:30–3:30</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">لجان <bdi dir="ltr">201-202-101-102</bdi></span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">60 سؤال MCQ</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Physiology I</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>9/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Practical, Oral, Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">Oral 11:30–11:45</bdi></span><span class="t">نظري <bdi dir="ltr">11:45–1:45</bdi></span><span class="t">عملي من <bdi>2</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">On Campus</bdi></span><span class="t">مبنى المعامل</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">Final 40 سؤال MCQ</span><span class="dot">·</span><span class="fp">Oral 5 أسئلة Essay</span><span class="dot">·</span><span class="fp">Practical 10 أسئلة MCQ</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Introduction of Computer</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>11/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">2–3</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>100</bdi> طالب معامل الطب</span><span class="t"><bdi>100</bdi> معامل السنتر</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">40 سؤال MCQ</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Technical English Language</span></td><td data-label="التاريخ"><span class="v">الأربع <bdi>13/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">1–3</bdi> م</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t">معامل الطب</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">لسه منعرفش</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Biochemistry I</span></td><td data-label="التاريخ"><span class="v">السبت <bdi>16/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">9–10</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t">معامل الطب</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">MCQ</span><span class="dot">·</span><span class="fp">Short Essay</span><span class="dot">·</span><span class="fp">(عدد الأسئلة لسه مش محدد)</span></span></td></tr>
+      <tr><td data-label="المادة" class="subj"><span class="v" dir="ltr">Histology I</span></td><td data-label="التاريخ"><span class="v">الاثنين <bdi>18/1/2027</bdi></span></td><td data-label="النوع"><span class="v" dir="ltr">Theoretical</span></td><td data-label="الوقت"><span class="v"><span class="t"><bdi dir="ltr">9–10</bdi> ص</span></span></td><td data-label="المكان"><span class="v"><span class="t"><bdi dir="ltr">Electronic</bdi></span><span class="t"><bdi>100</bdi> معامل الطب</span><span class="t"><bdi>100</bdi> معامل السنتر</span></span></td><td data-label="نظام الامتحان" class="fmtcell"><span class="v"><span class="fp">40 درجة MCQ + 20 درجة Essay</span></span></td></tr>
       </tbody>
     </table>
       <p class="finalnote">الجدول ده لمستوى أول بس، والأسماء والمواعيد واللجان زي ما كتبتها الكلية.</p>
@@ -275,16 +285,17 @@ table.finals td[data-label="الوقت"] .t{white-space:nowrap}
 آخر تحديث: السبت 19/12/2026
 
 جدول الفاينل (مستوى أول):
-- Anatomy1 — السبت 26/12/2026 — Practical, Oral, Theoretical — Oral 11:30–11:45، نظري 11:45–1:45، عملي من 2 م — On Campus، لجان 201-202-101-102، مبنى المعامل (Labs Building)
-- Biology — الاثنين 28/12/2026 — Theoretical — 11:30–12:30 — On Campus، 201-202-101-102
-- Communication Skills — الأربع 30/12/2026 — Theoretical — 10:30–11:30 ص — On Campus، 201-202-101-102
-- Pathology — الأحد 3/1/2027 — Theoretical — 11:30–1:30 م — Electronic، 50 طالب في معامل الطب و150 في معامل السنتر
-- Biophysics — الثلاثاء 5/1/2027 — Theoretical — 1:30–3:30 م — On Campus، 201-202-101-102
-- Physiology I — السبت 9/1/2027 — Practical, Oral, Theoretical — Oral 11:30–11:45، نظري 11:45–1:45، عملي من 2 م — On Campus، مبنى المعامل
-- Introduction of Computer — الاثنين 11/1/2027 — Theoretical — 2–3 م — Electronic، 100 طالب معامل الطب و100 معامل السنتر
-- Technical English Language — الأربع 13/1/2027 — Theoretical — 1–3 م — Electronic، معامل الطب
-- Biochemistry I — السبت 16/1/2027 — Theoretical — 9–10 ص — Electronic، معامل الطب
-- Histology I — الاثنين 18/1/2027 — Theoretical — 9–10 ص — Electronic، 100 معامل الطب و100 معامل السنتر
+- Anatomy1 — السبت 26/12/2026 — Practical, Oral, Theoretical — Oral 11:30–11:45، نظري 11:45–1:45، عملي من 2 م — On Campus، لجان 201-202-101-102، مبنى المعامل (Labs Building) — نظام الامتحان: Final 40 درجة (MCQ & Essay) · Oral 10 (True & False) · Practical 10 (Data Show)
+- Biology — الاثنين 28/12/2026 — Theoretical — 11:30–12:30 — On Campus، 201-202-101-102 — نظام الامتحان: 40 درجة MCQ + 20 درجة Essay
+- Communication Skills — الأربع 30/12/2026 — Theoretical — 10:30–11:30 ص — On Campus، 201-202-101-102 — نظام الامتحان: لسه منعرفش
+- Pathology — الأحد 3/1/2027 — Theoretical — 11:30–1:30 م — Electronic، 50 طالب في معامل الطب و150 في معامل السنتر — نظام الامتحان: MCQ · Matching · Complete · Scientific Term (عدد الأسئلة لسه مش محدد)
+- Biophysics — الثلاثاء 5/1/2027 — Theoretical — 1:30–3:30 م — On Campus، 201-202-101-102 — نظام الامتحان: 60 سؤال MCQ
+- Physiology I — السبت 9/1/2027 — Practical, Oral, Theoretical — Oral 11:30–11:45، نظري 11:45–1:45، عملي من 2 م — On Campus، مبنى المعامل — نظام الامتحان: Final 40 سؤال MCQ · Oral 5 أسئلة Essay · Practical 10 أسئلة MCQ
+- Introduction of Computer — الاثنين 11/1/2027 — Theoretical — 2–3 م — Electronic، 100 طالب معامل الطب و100 معامل السنتر — نظام الامتحان: 40 سؤال MCQ
+- Technical English Language — الأربع 13/1/2027 — Theoretical — 1–3 م — Electronic، معامل الطب — نظام الامتحان: لسه منعرفش
+- Biochemistry I — السبت 16/1/2027 — Theoretical — 9–10 ص — Electronic، معامل الطب — نظام الامتحان: MCQ · Short Essay (عدد الأسئلة لسه مش محدد)
+- Histology I — الاثنين 18/1/2027 — Theoretical — 9–10 ص — Electronic، 100 معامل الطب و100 معامل السنتر — نظام الامتحان: 40 درجة MCQ + 20 درجة Essay
+
 
 المواعيد والتعديلات:
 مفيش مواعيد أو تعديلات دلوقتي
