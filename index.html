@@ -193,6 +193,97 @@ table.finals td.fmtcell .fp{display:inline-block;max-width:100%}
  table.finals td.fmtcell .v{display:block;width:100%;white-space:normal;overflow-wrap:break-word}
 }
 </style>
+
+<style>
+
+/* ===== finals design override (visual only) ===== */
+body{overflow-x:hidden}
+.wrap{position:relative}
+.topbar{overflow:hidden}
+.topbar::after{content:'';position:absolute;pointer-events:none}
+section{position:relative}
+.sec-head{align-items:center}
+.index a{transition:transform .15s,box-shadow .15s,background .15s}
+.index a:hover{transform:translateY(-1px)}
+button,.mitem,.modal-close{transition:filter .15s,transform .15s}
+button:hover,.mitem:hover,.modal-close:hover{filter:brightness(1.08)}
+button:active,.mitem:active{transform:translateY(1px)}
+.emptynote{opacity:1 !important;font-weight:600}
+.finalnote{opacity:.85}
+table.finals td.subj .v{unicode-bidi:plaintext}
+@media (max-width:560px){
+  .wrap{padding:16px 12px 36px}
+  .topbar h1{font-size:24px !important}
+  section{padding:16px 14px !important}
+  .sec-head h2{font-size:18px !important}
+  table.finals td::before{font-weight:700;opacity:.85}
+}
+
+
+/* Design 4 — غرفة العمليات */
+html[data-theme=light] body{background:#EDEDE8;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.035) 0 1px,transparent 1px 26px);color:#141414}
+html[data-theme=dark] body{background:#080808;background-image:repeating-linear-gradient(0deg,rgba(255,212,0,.05) 0 1px,transparent 1px 26px);color:#F5F5F0}
+html[data-theme=light] .topbar,html[data-theme=dark] .topbar{background:#111111;color:#F5F5F0;border:3px solid #111111;border-radius:2px;box-shadow:8px 8px 0 #FFD400;padding:34px 24px 22px}
+.topbar::before{content:'';position:absolute;top:0;inset-inline:0;height:12px;background:repeating-linear-gradient(45deg,#FFD400 0 14px,#111111 14px 28px)}
+.topbar::after{inset-inline-end:24px;bottom:12px;width:38px;height:38px;border:3px solid #FFD400;transform:rotate(45deg);opacity:.9}
+.topbar .meta{padding-inline-end:62px}
+html[data-theme=light] .topbar .kicker,html[data-theme=dark] .topbar .kicker{color:#FFD400;font-weight:700}
+html[data-theme=light] .topbar h1,html[data-theme=dark] .topbar h1{font-size:32px;color:#FFFFFF}
+html[data-theme=light] .topbar .meta,html[data-theme=dark] .topbar .meta{color:#D8D8D0}
+html[data-theme=light] .menu-btn,html[data-theme=dark] .menu-btn{color:#FFD400;border:2px solid #FFD400;background:#111111;border-radius:2px;z-index:2}
+html[data-theme=light] .index a{background:#FFFFFF;border:2.5px solid #111111;color:#141414;border-radius:2px;box-shadow:3px 3px 0 #111111}
+html[data-theme=dark] .index a{background:#111111;border:2.5px solid #FFD400;color:#F5F5F0;border-radius:2px;box-shadow:3px 3px 0 rgba(255,212,0,.5)}
+html[data-theme=light] .index a b{color:#141414;background:#FFD400;padding:0 6px}
+html[data-theme=dark] .index a b{color:#111111;background:#FFD400;padding:0 6px}
+html[data-theme=light] section{background:#FFFFFF;border:2.5px solid #111111;border-radius:2px;box-shadow:6px 6px 0 rgba(17,17,17,.9)}
+html[data-theme=dark] section{background:#101010;border:2.5px solid #FFD400;border-radius:2px;box-shadow:6px 6px 0 rgba(255,212,0,.35)}
+html[data-theme=light] .sec-head,html[data-theme=dark] .sec-head{background:#111111;color:#FFD400;border-bottom:4px solid #FFD400;padding:8px 10px;margin:-6px -8px 16px}
+html[data-theme=light] .sec-head h2,html[data-theme=dark] .sec-head h2{color:#FFFFFF}
+html[data-theme=light] .sec-num,html[data-theme=dark] .sec-num{background:#FFD400;color:#111111;border-radius:0;font-size:16px;padding:2px 11px}
+html[data-theme=light] .sec-head .count,html[data-theme=dark] .sec-head .count{color:#FFD400}
+html[data-theme=light] table.finals th{background:#111111;color:#FFD400;opacity:1;border:1.5px solid #111111}
+html[data-theme=dark] table.finals th{background:#FFD400;color:#111111;opacity:1;border:1.5px solid #FFD400}
+html[data-theme=light] table.finals td{border:1.5px solid #111111}
+html[data-theme=dark] table.finals td{border:1.5px solid #3A3A3A}
+html[data-theme=light] table.finals tbody tr:nth-child(even){background:#FFF6C9}
+html[data-theme=dark] table.finals tbody tr:nth-child(even){background:#181818}
+html[data-theme=light] table.finals td.subj{color:#141414}
+html[data-theme=dark] table.finals td.subj{color:#FFD400}
+html[data-theme=light] .emptynote{color:#4A4A44}
+html[data-theme=dark] .emptynote{color:#CFCFC4}
+html[data-theme=light] footer{color:#4A4A44;border-top:3px solid #111111}
+html[data-theme=dark] footer{color:#CFCFC4;border-top:3px solid #FFD400}
+html[data-theme=light] .drawer{background:#FFFFFF;color:#141414;border-inline-start:4px solid #111111}
+html[data-theme=dark] .drawer{background:#0A0A0A;color:#F5F5F0;border-inline-start:4px solid #FFD400}
+html[data-theme=light] .mitem{border:2px solid #111111;background:#FFF6C9;color:#141414;border-radius:2px}
+html[data-theme=dark] .mitem{border:2px solid #FFD400;background:#141414;color:#F5F5F0;border-radius:2px}
+html[data-theme=light] .modal-box{background:#FFFFFF;border:3px solid #111111;border-radius:2px}
+html[data-theme=dark] .modal-box{background:#101010;border:3px solid #FFD400;border-radius:2px}
+html[data-theme=light] .modal-close,html[data-theme=dark] .modal-close{background:#FFD400;border:2px solid #111111;color:#111111;border-radius:2px}
+html[data-theme=light] .toast{background:#111111;color:#FFD400;border:2px solid #FFD400;border-radius:2px}
+html[data-theme=dark] .toast{background:#FFD400;color:#111111;border-radius:2px}
+@media (max-width:560px){html[data-theme=light] table.finals tr{border:2.5px solid #111111;background:#FFFFFF}html[data-theme=dark] table.finals tr{border:2.5px solid #FFD400;background:#121212}}
+
+</style>
+<style>
+/* ===== countdown to first final exam (added at Mazen's request) ===== */
+.countdown{position:relative;background:#111111;color:#F5F5F0;border:3px solid #111111;border-radius:2px;box-shadow:8px 8px 0 #FFD400;padding:28px 20px 20px;margin-top:22px;overflow:hidden}
+.countdown::before{content:'';position:absolute;top:0;inset-inline:0;height:12px;background:repeating-linear-gradient(45deg,#FFD400 0 14px,#111111 14px 28px)}
+html[data-theme=dark] .countdown{border-color:#FFD400;box-shadow:8px 8px 0 rgba(255,212,0,.35)}
+.cd-title{font-size:20px;font-weight:700;color:#FFD400}
+.cd-sub{font-size:14px;color:#D8D8D0;margin-top:3px}
+.cd-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.cd-cell{border:2.5px solid #FFD400;background:#000000;padding:10px 4px 8px;text-align:center}
+.cd-num{display:block;font-size:34px;font-weight:700;color:#FFFFFF;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd-lab{display:block;font-size:13px;font-weight:700;color:#FFD400;margin-top:4px}
+@media (max-width:560px){
+  .countdown{padding:26px 12px 16px;box-shadow:6px 6px 0 #FFD400}
+  html[data-theme=dark] .countdown{box-shadow:6px 6px 0 rgba(255,212,0,.35)}
+  .cd-title{font-size:18px}
+  .cd-grid{gap:7px}
+  .cd-num{font-size:26px}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -200,9 +291,21 @@ table.finals td.fmtcell .fp{display:inline-block;max-width:100%}
     <button class="menu-btn" id="menuBtn" onclick="openMenu()" aria-label="القائمة"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <div class="kicker">النشرة الأسبوعية</div>
     <h1>الأسبوع الرابع عشر</h1>
-    <div class="meta">آخر تحديث: السبت 19/12/2026 - 2:18 مساءً</div>
+    <div class="meta">آخر تحديث: السبت 19/12/2026 - 3:03 مساءً</div>
     
   </header>
+
+  <div class="countdown" id="cd-box" role="timer" aria-label="العد التنازلي لأول امتحان فاينل">
+    <div class="cd-title" id="cd-title">العد التنازلي لأول امتحان فاينل</div>
+    <div class="cd-sub" id="cd-sub"><span dir="ltr">Anatomy1</span> — السبت <bdi>26/12/2026</bdi> — <bdi dir="ltr">11:30</bdi></div>
+    <div class="cd-grid">
+      <div class="cd-cell"><span class="cd-num" id="cd-d" dir="ltr">00</span><span class="cd-lab">أيام</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cd-h" dir="ltr">00</span><span class="cd-lab">ساعات</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cd-m" dir="ltr">00</span><span class="cd-lab">دقائق</span></div>
+      <div class="cd-cell"><span class="cd-num" id="cd-s" dir="ltr">00</span><span class="cd-lab">ثواني</span></div>
+    </div>
+  </div>
+
 
   <div id="strip" class="strip" hidden></div>
 
@@ -388,5 +491,61 @@ sortSections();render();
 </script>
 <script data-goatcounter="https://hnu-pt1.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <!-- redeploy -->
+<script>
+(function(){
+  /* Finals exams extracted from the «جدول الفاينل» table above (start = first listed time, Africa/Cairo +02:00).
+     The countdown always targets the first exam still in the future and rolls over automatically. */
+  var exams=[
+    {name:'Anatomy1',day:'السبت',date:'26/12/2026',time:'11:30',suf:'',iso:'2026-12-26T11:30:00+02:00'},
+    {name:'Biology',day:'الاثنين',date:'28/12/2026',time:'11:30',suf:'',iso:'2026-12-28T11:30:00+02:00'},
+    {name:'Communication Skills',day:'الأربع',date:'30/12/2026',time:'10:30',suf:' ص',iso:'2026-12-30T10:30:00+02:00'},
+    {name:'Pathology',day:'الأحد',date:'3/1/2027',time:'11:30',suf:'',iso:'2027-01-03T11:30:00+02:00'},
+    {name:'Biophysics',day:'الثلاثاء',date:'5/1/2027',time:'1:30',suf:' م',iso:'2027-01-05T13:30:00+02:00'},
+    {name:'Physiology I',day:'السبت',date:'9/1/2027',time:'11:30',suf:'',iso:'2027-01-09T11:30:00+02:00'},
+    {name:'Introduction of Computer',day:'الاثنين',date:'11/1/2027',time:'2:00',suf:' م',iso:'2027-01-11T14:00:00+02:00'},
+    {name:'Technical English Language',day:'الأربع',date:'13/1/2027',time:'1:00',suf:' م',iso:'2027-01-13T13:00:00+02:00'},
+    {name:'Biochemistry I',day:'السبت',date:'16/1/2027',time:'9:00',suf:' ص',iso:'2027-01-16T09:00:00+02:00'},
+    {name:'Histology I',day:'الاثنين',date:'18/1/2027',time:'9:00',suf:' ص',iso:'2027-01-18T09:00:00+02:00'}
+  ];
+  exams.forEach(function(e){e.t=new Date(e.iso).getTime();});
+  var boxEl=document.getElementById('cd-box'),
+      titleEl=document.getElementById('cd-title'),
+      subEl=document.getElementById('cd-sub'),
+      dEl=document.getElementById('cd-d'),hEl=document.getElementById('cd-h'),
+      mEl=document.getElementById('cd-m'),sEl=document.getElementById('cd-s');
+  function pad(n){return String(n).padStart(2,'0');}
+  function subHTML(e){
+    return '<span dir="ltr">'+e.name+'</span> — '+e.day+' <bdi>'+e.date+'</bdi> — <bdi dir="ltr">'+e.time+'</bdi>'+e.suf;
+  }
+  var cur=-2; /* sentinel: forces label render on first tick, incl. fresh load after the last exam */
+  function tick(){
+    var now=Date.now();
+    var idx=-1;
+    for(var i=0;i<exams.length;i++){ if(exams[i].t>now){ idx=i; break; } }
+    if(idx!==cur){
+      cur=idx;
+      if(idx===-1){
+        titleEl.textContent='العد التنازلي للامتحان القادم';
+        subEl.innerHTML='انتهت امتحانات الفاينل — '+subHTML(exams[exams.length-1]);
+        boxEl.setAttribute('aria-label','العد التنازلي للامتحان القادم');
+      }else{
+        titleEl.textContent=(idx===0)?'العد التنازلي لأول امتحان فاينل':'العد التنازلي للامتحان القادم';
+        subEl.innerHTML=subHTML(exams[idx]);
+        boxEl.setAttribute('aria-label',titleEl.textContent);
+      }
+    }
+    var diff=(idx===-1)?0:(exams[idx].t-now);
+    if(diff<0)diff=0;
+    var s=Math.floor(diff/1000);
+    var d=Math.floor(s/86400); s%=86400;
+    var h=Math.floor(s/3600); s%=3600;
+    var m=Math.floor(s/60); var sec=s%60;
+    dEl.textContent=pad(d); hEl.textContent=pad(h);
+    mEl.textContent=pad(m); sEl.textContent=pad(sec);
+  }
+  tick();
+  setInterval(tick,1000);
+})();
+</script>
 </body>
 </html>
