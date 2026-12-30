@@ -291,8 +291,8 @@ html[data-theme=dark] .countdown{border-color:#FFD400;box-shadow:8px 8px 0 rgba(
 #sched-modal.zoomed img.sched{width:1400px;max-width:none;cursor:zoom-out}
 .zoom-hint{text-align:center;font-size:13px;opacity:.75;margin-top:8px}
 tr.exam-done{opacity:.55}
-td.done-line{font-size:12.5px;padding:6px 10px !important;text-align:right;white-space:nowrap}
-.done-badge{white-space:nowrap}
+td.done-line{font-size:12.5px;padding:6px 12px !important;text-align:right;white-space:normal;overflow:visible;box-sizing:border-box}
+.done-badge{white-space:nowrap;margin-inline-start:6px}
 .done-badge{display:inline-block;background:#1a7f37;color:#fff;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;margin-inline-start:8px;vertical-align:middle}
 </style>
 </head>
@@ -305,18 +305,7 @@ td.done-line{font-size:12.5px;padding:6px 10px !important;text-align:right;white
     <div class="meta">آخر تحديث: الاثنين 28/12/2026 - 3:32 مساءً</div>
     
   </header>
-
-    <section id="s5">
-      <div class="sec-head"><span class="sec-num">1</span><h2>ملاحظات</h2><span class="count">1 ملاحظة</span></div>
-      <style>
-      html[data-theme=light] .notecard{background:#FFFFFF;border:2.5px solid #111111;box-shadow:3px 3px 0 #111111}
-      html[data-theme=dark] .notecard{background:#121212;border:2.5px solid #FFD400;box-shadow:3px 3px 0 rgba(255,212,0,.5)}
-      .notecard{font-size:14.5px;line-height:1.8;padding:12px 14px;border-radius:2px;margin:0;font-weight:600}
-      </style>
-      <p class="notecard">من الامتحانات الجاية ممنوع دخول الامتحان من غير البطاقة الشخصية، وصورة البطاقة على الموبايل مش مقبولة.</p>
-    </section>
-
-  <div class="countdown" id="cd-box" role="timer" aria-label="العد التنازلي لأول امتحان فاينل">
+<div class="countdown" id="cd-box" role="timer" aria-label="العد التنازلي لأول امتحان فاينل">
     <div class="cd-title" id="cd-title">العد التنازلي لأول امتحان فاينل</div>
     <div class="cd-sub" id="cd-sub"><span dir="ltr">Communication Skills</span> — الأربع <bdi>30/12/2026</bdi> — <bdi dir="ltr">10:30</bdi></div>
     <div class="cd-grid">
@@ -330,17 +319,10 @@ td.done-line{font-size:12.5px;padding:6px 10px !important;text-align:right;white
 
   <div id="strip" class="strip" hidden></div>
 
-  <nav class="index">
-    <a href="#s5">ملاحظات <b>1</b></a>
-    <a href="#s1">جدول الفاينل <b>10</b></a>
-    <a href="#s2">المواعيد والتعديلات <b>0</b></a>
-    <a href="#s3">الأسايمنتات <b>0</b></a>
-    <a href="#s4">الكويزات والامتحانات <b>0</b></a>
-  </nav>
-
   <main>
+    <p style="text-align:center;font-size:12.5px;font-weight:700;margin:10px 4px 0;opacity:.85">ممنوع دخول الامتحان من غير البطاقة الشخصية — صورة الموبايل مش مقبولة.</p>
     <section id="s1">
-      <div class="sec-head"><span class="sec-num">2</span><h2>جدول الفاينل</h2><span class="count">10 امتحانات</span></div>
+      <div class="sec-head"><span class="sec-num">1</span><h2>جدول الفاينل</h2><span class="count">10 امتحانات</span></div>
       <div class="finals-wrap">
     <table class="finals">
       <thead><tr><th>المادة</th><th>التاريخ</th><th>النوع</th><th>الوقت</th><th>المكان</th><th>نظام الامتحان</th></tr></thead>
@@ -361,16 +343,16 @@ td.done-line{font-size:12.5px;padding:6px 10px !important;text-align:right;white
       </div>
     </section>
     <section id="s2">
-      <div class="sec-head"><span class="sec-num">3</span><h2>المواعيد والتعديلات</h2><span class="count">0 عنصر</span></div>
+      <div class="sec-head"><span class="sec-num">2</span><h2>المواعيد والتعديلات</h2><span class="count">0 عنصر</span></div>
       <p class="emptynote" style="margin:0;padding:14px 4px;font-size:14px;opacity:.65">مفيش مواعيد أو تعديلات دلوقتي</p>
     
     </section>
     <section id="s3">
-      <div class="sec-head"><span class="sec-num">4</span><h2>الأسايمنتات</h2><span class="count">0 عنصر</span></div>
+      <div class="sec-head"><span class="sec-num">3</span><h2>الأسايمنتات</h2><span class="count">0 عنصر</span></div>
       <p class="emptynote" style="margin:0;padding:14px 4px;font-size:14px;opacity:.65">مفيش أسايمنتات دلوقتي</p>
     </section>
     <section id="s4">
-      <div class="sec-head"><span class="sec-num">5</span><h2>الكويزات والامتحانات</h2><span class="count">0 عنصر</span></div>
+      <div class="sec-head"><span class="sec-num">4</span><h2>الكويزات والامتحانات</h2><span class="count">0 عنصر</span></div>
       <p class="emptynote" style="margin:0;padding:14px 4px;font-size:14px;opacity:.65">مفيش كويزات أو امتحانات دلوقتي</p>
     
     </section>
